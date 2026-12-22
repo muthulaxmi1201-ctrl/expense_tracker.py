@@ -1,79 +1,32 @@
-# expense_tracker.py
-Expense Tracker is a Python-based application that helps users manage their daily expenses. It allows users to add, view, and calculate expenses, along with category-wise summaries. The application uses CSV and JSON file handling to store expense records permanently. This project demonstrates Python programming, file handling, and data management.
-💰 Expense Tracker (CSV/JSON)
+Expense Tracker
 
-📌 Project Description
+Project Description
 
-Expense Tracker is a Python-based application designed to help users manage and track their daily expenses. It allows users to record expenses, view expense history, calculate total spending, and generate category-wise expense summaries.
+This project is a Python-based Expense Tracker. It helps users record and manage their daily expenses.
 
-The application uses CSV and JSON file handling to store expense records permanently, making it easy to maintain and access financial records.
+Features
 
-✨ Features
+- Add expenses
+- View all expenses
+- Calculate total expenses
+- Save expenses in CSV format
+- Save and load expenses in JSON format
 
-- Add new expenses.
-- View all recorded expenses.
-- Calculate total expenses.
-- Generate category-wise expense summaries.
-- Store expense records in CSV format.
-- Store expense records in JSON format.
-- Automatically load previously saved expenses.
-- Validate user input.
+Technologies Used
 
-🛠️ Technologies Used
+- Python
+- CSV
+- JSON
 
-- Python 3
-- CSV Module
-- JSON Module
-- OS Module
-- Datetime Module
-- File Handling
+How to Run
 
-📂 Project Structure
+1. Open the Python file.
+2. Run "expense_tracker.py".
+3. Select an option from the menu.
+4. Enter the required expense details.
 
-Expense-Tracker-CSV-JSON/
-│
-├── expense_tracker.py
-├── expenses.csv
-├── expenses.json
-└── README.md
+Internship Details
 
-The CSV and JSON files are generated automatically when the application saves expenses in the selected format.
-
-▶️ How to Run
-
-1. Install Python 3.
-2. Clone or download this repository.
-3. Open the project folder in VS Code or Python IDLE.
-4. Run the following command:
-
-python expense_tracker.py
-
-5. Choose your preferred storage format (CSV/JSON).
-6. Select an option from the menu to manage expenses.
-
-📊 Main Menu
-
-1. Add Expense
-2. View Expenses
-3. Total Expenses
-4. Category Summary
-5. Exit
-
-🎯 Learning Outcomes
-
-- Understanding Python functions.
-- Working with CSV and JSON files.
-- Implementing file handling.
-- Using lists and dictionaries.
-- Handling user input and exceptions.
-- Building a menu-driven Python application.
-
-👩‍💻 Author
-
-Muthulakshmi R
-
-Python Programming Intern
-
-📄 License
-
-This project is created for educational and internship purposes.
+- Internship Provider: CODTECH IT Solutions
+- Intern ID: CIS613
+- Task: Task 3 – Expense Tracker
